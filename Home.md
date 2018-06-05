@@ -1,7 +1,8 @@
 This is to serve as a quick introduction to what was done and why.
 # Firewall
 The firewall is broken into two sections the users and the allowed protocols. The only way to get access is to be in the
-group that has the access otherwise the firewall will drop the connection. Their are seven users which are defined as follows 1. Level 1 mapped to GUID 1000 no network access at all
+group that has the access otherwise the firewall will drop the connection. Their are seven users which are defined as follows 
+        1. Level 1 mapped to GUID 1000 no network access at all
         2. Level 2 mapped to GUID 1100 only internal network access allowed 
         3. Level 3 mapped to GUID 1200 adds limited internet access 
         4. Level 4 mapped to GUID 1300 adds Email and file sharing (for bigger emails)
