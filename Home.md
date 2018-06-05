@@ -27,7 +27,6 @@ group that has the access otherwise the firewall will drop the connection. Their
   8. Securezone this is a effort to stop certain banking trojans when used allows only banking sites and DNS
       Allows HTTP/S and DNS
 
-The Internet is blocked to provide clean access by using open dns family servers has a blacklist and matches word in the tcp header (such as facebook.com). It logs all used internet access which can be sent to a log viewer so the user
-can see the internet usage. It also logs atempted access and blacklist with the GUID. It is setup to use PSAD a program that blocks and reports port scans also with a IDS based on snort for IPtables FWSnort. Thier is also  blacklist from peer gardian. 
+The Internet is blocked to provide clean access by using open dns family servers has a blacklist and matches selected words in the tcp header (such as facebook.com). It does not filter this is only a level 3 network block. It logs all used internet access which can be sent to a log viewer so the user can see the internet usage. It also logs atempted access and blacklist with the GUID. It is setup to use PSAD a program that blocks and reports port scans also with a IDS based on snort for IPtables FWSnort. Thier is also  blacklist from peer gardian. 
 
 Please note that netsticks that funcion as a webserver (access is on a local network) is allowed. 
