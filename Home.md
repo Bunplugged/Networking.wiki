@@ -2,13 +2,13 @@ This is to serve as a quick introduction to what was done and why.
 # Firewall
 The firewall is broken into two sections the users and the allowed protocols. The only way to get access is to be in the
 group that has the access otherwise the firewall will drop the connection. Their are seven users which are defined as follows 
-    1. Level 1 mapped to GUID 1000 no network access at all
-    2. Level 2 mapped to GUID 1100 only internal network access allowed 
-    3. Level 3 mapped to GUID 1200 adds limited internet access 
-    4. Level 4 mapped to GUID 1300 adds Email and file sharing (for bigger emails)
-    5. Level 5 mapped to GUID 1400 adds a whitelist and allows banks
-    6. Level 6 mapped to GUID 1500 add full internet acccess but has a limit on it (bytes)
-    7. Level 7 mapped to GUID 1600 full internet access
+  1. Level 1 mapped to GUID 1000 no network access at all
+  2. Level 2 mapped to GUID 1100 only internal network access allowed 
+  3. Level 3 mapped to GUID 1200 adds limited internet access 
+  4. Level 4 mapped to GUID 1300 adds Email and file sharing (for bigger emails)
+  5. Level 5 mapped to GUID 1400 adds a whitelist and allows banks
+  6. Level 6 mapped to GUID 1500 add full internet acccess but has a limit on it (bytes)
+  7. Level 7 mapped to GUID 1600 full internet access
 These users are then mapped to protocols that are allowed which are
   1. Microsoft Networking enables to connect with Microsoft computers
       Allows samba protocols only to internal network addresses 
