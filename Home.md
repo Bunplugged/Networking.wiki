@@ -9,7 +9,7 @@ group that has the access otherwise the firewall will drop the connection. Their
   5. Level 5 mapped to GUID 1400 adds a whitelist and allows banks
   6. Level 6 mapped to GUID 1500 add full internet acccess but has a limit on it (bytes)
   7. Level 7 mapped to GUID 1600 full internet access
-These users are then mapped to protocols that are allowed which are
+## These users are then mapped to protocols that are allowed which are
   1. Microsoft Networking enables to connect with Microsoft computers
       Allows samba protocols only to internal network addresses 
   2. Apple Networking enables to connect to Apple computers
